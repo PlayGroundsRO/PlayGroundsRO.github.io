@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" id="htmlRoot">
+<html lang="ro" id="htmlRoot">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -588,9 +588,9 @@
     50%{opacity:0.3;}
   }
 
-  [data-lang="ro"]{display:none;}
-  html[data-current="ro"] [data-lang="en"]{display:none;}
-  html[data-current="ro"] [data-lang="ro"]{display:inline;}
+  [data-lang="en"]{display:none;}
+  html[data-current="en"] [data-lang="ro"]{display:none;}
+  html[data-current="en"] [data-lang="en"]{display:inline;}
 </style>
 </head>
 <body>
@@ -629,8 +629,8 @@
 <header>
   <div class="logo">playgrounds<span>.ro</span></div>
   <div class="lang-toggle">
-    <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
-    <button class="lang-btn" id="btnRo" onclick="setLang('ro')">RO</button>
+    <button class="lang-btn active" id="btnRo" onclick="setLang('ro')">RO</button>
+    <button class="lang-btn" id="btnEn" onclick="setLang('en')">EN</button>
   </div>
 </header>
 
